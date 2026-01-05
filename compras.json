@@ -1,0 +1,28 @@
+[
+    {
+        "cliente": "Ana",
+        "itens": [
+            {
+                "produto": "Notebook",
+                "valor": 3500
+            },
+            {
+                "produto": "Mouse",
+                "valor": 80
+            },
+            {
+                "produto": "Teclado",
+                "valor": 150
+            }
+        ]
+    },
+    {
+        "Cliente": "joao",
+        "itens": [
+            {
+                "Produto": "laranja",
+                "Valor": "5"
+            }
+        ]
+    }
+]

@@ -1,0 +1,24 @@
+[
+    {
+        "id_paciente": 2,
+        "nome": "Vitor Deroldo",
+        "data_nascimento": "2007-06-05 00:00:00",
+        "idade": 18,
+        "sexo": "Masculino",
+        "cpf": "24041957869",
+        "telefone": "11 947364147",
+        "email": "vderoldo@gmail.com",
+        "endereco": "Rua togo"
+    },
+    {
+        "id_paciente": 3,
+        "nome": "Vitor",
+        "data_nascimento": "2007-06-06 00:00:00",
+        "idade": 18,
+        "sexo": "Masculino",
+        "cpf": "24041957869",
+        "telefone": "+55 11 94736-4147",
+        "email": "vderoldo@gmail.com",
+        "endereco": "Rua Togo"
+    }
+]

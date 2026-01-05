@@ -1,0 +1,52 @@
+[
+    {
+        "id": 2,
+        "data": "02/10/2025 00:00",
+        "humor": "Feliz"
+    },
+    {
+        "id": 3,
+        "data": "06/10/2025 00:00",
+        "humor": "Ansioso"
+    },
+    {
+        "id": 4,
+        "data": "11/10/2025 00:00",
+        "humor": "Tranquila"
+    },
+    {
+        "id": 5,
+        "data": "16/10/2025 00:00",
+        "humor": "Neutro"
+    },
+    {
+        "id": 6,
+        "data": "21/10/2025 00:00",
+        "humor": "Triste"
+    },
+    {
+        "id": 7,
+        "data": "26/10/2025 00:00",
+        "humor": "Motivado"
+    },
+    {
+        "id": 8,
+        "data": "02/11/2025 00:00",
+        "humor": "Cansada"
+    },
+    {
+        "id": 9,
+        "data": "06/11/2025 00:00",
+        "humor": "Grato"
+    },
+    {
+        "id": 10,
+        "data": "11/11/2025 09:14",
+        "humor": "Contente"
+    },
+    {
+        "id": 11,
+        "data": "11/11/2025 09:14",
+        "humor": "Estressado"
+    }
+]

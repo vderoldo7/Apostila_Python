@@ -1,0 +1,2 @@
+Vitor:10.0
+Rafael:4.0
